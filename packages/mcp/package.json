@@ -28,18 +28,18 @@
   },
   "dependencies": {
     "@brass-lantern/engine": "^2.3.0",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "jiti": "^2.7.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.14.0",
-    "globals": "^17.14.0",
-    "tsx": "^4.23.15",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "tsx": "^4.23.18",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.72.2",
+    "typescript-eslint": "^8.79.0",
     "vitest": "^5.1.0"
   },
   "publishConfig": { "access": "public", "provenance": true },
